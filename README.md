@@ -67,5 +67,5 @@ and copy and paste this api key to the env file in STABLE_API
 
 ## Author Info
 
-#### ANURAG NANDA
+#### ANUDHI MISHRA
 
